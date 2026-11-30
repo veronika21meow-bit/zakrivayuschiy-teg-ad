@@ -1,1 +1,1 @@
-https://veronika21meow-bit.github.io/zakrivayuschiy-teg-ad/
+https://github.com/veronika21meow-bit/zakrivayuschiy-teg-ad
